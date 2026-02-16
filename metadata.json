@@ -1,0 +1,7 @@
+{
+  "name": "Jain Stotra Sangrah",
+  "description": "A collection of sacred Jain Stotras including Bhaktamara, Kalyanmandir, and more with word-for-word meanings.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
